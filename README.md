@@ -13,5 +13,5 @@ C#, SQL ve web teknolojileri üzerine çalışıyorum. Python öğreniyorum.
 - [Kargo Desi Otomasyonu](https://github.com/erenyasar1/kargo-desi-otomasyonu) — C# konsol, ekip projesi
 
 ## İletişim
-- LinkedIn: https://www.linkedin.com/in/eren-ya%C5%9Far-77b4a433b/
+- LinkedIn: https://www.linkedin.com/in/erenyasar1
 - Site: https://yasarticaret.runasp.net
